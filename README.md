@@ -16,7 +16,7 @@ These can be run in the browser via the Colab links.
 ## Running these notebooks locally
 
 To run these notebooks locally you will need to install the `openfe` package,
-this is best done using [the instuctions here](https://docs.openfree.energy/en/stable/installation.html)
+this is best done using [the instuctions here](https://docs.openfree.energy/en/latest/installation.html)
 
 Then you can download a copy of the notebooks:
 
