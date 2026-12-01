@@ -71,7 +71,7 @@ openfe plan-rbfe-network -M tyk2_ligands.sdf -p tyk2_protein.pdb -o network_setu
 
 If you are looking to run an RBFE campaign on a system that contains a membrane, you will need to use ``--protein-membrane`` instead of `-p` or ``--protein``.
 Membrane-containing protein systems must be provided as fully built, solvated, and pre-equilibrated systems, including correctly defined box vectors.
-See the [RBFE calculations of a Protein-Membrane System tutorial](https://docs.openfree.energy/en/latest/tutorials/rbfe_membrane_protein.html) for details on how to prepare the input system.
+See the [RBFE calculations of a Protein-Membrane System tutorial](https://docs.openfe.org/en/latest/tutorials/rbfe_membrane_protein.html) for details on how to prepare the input system.
 
 
 The `openfe plan-rbfe-network` command will result in a directory called `network_setup/`, which is structured like this:
@@ -120,7 +120,7 @@ Here are the specifics on how these simulation are set up:
 1. **kartograf** is used to generate the atom mappings between ligands.
 2. The ligand network is a minimal spanning tree, with the default LOMAP scorer used to score the mappings.
 3. Solvent is water with NaCl at an ionic strength of 0.15 M (neutralized) with a minimum distance of 1.2 nm from the solute to the edge of the box.
-4. The protocol used is OpenFE's OpenMM-based Hybrid Topology RFE protocol, with [default settings](https://docs.openfree.energy/en/stable/reference/api/openmm_rfe.html#protocol-settings).
+4. The protocol used is OpenFE's OpenMM-based Hybrid Topology RFE protocol, with [default settings](https://docs.openfe.org/en/latest/reference/api/openmm_rfe.html#protocol-settings).
 
 ### Optional step: Customize your campaign setup
 

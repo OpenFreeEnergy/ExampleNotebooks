@@ -14,7 +14,7 @@ shows how you have more flexibility when working with the Python interface.
    this tutorial at the OMSF workshop in May 2023.
 
 2. If you haven't already, install OpenFE using [our recommended install
-   instructions](https://docs.openfree.energy/en/stable/installation.html#installation-with-mambaforge-recommended).
+   instructions](https://docs.openfe.org/en/latest/installation.html#installation-with-mambaforge-recommended).
    We highly recommend installing with `mamba` over `conda`; there is a huge
    gap in performance.
 
